@@ -32,6 +32,6 @@ Systems that connect real-world workflows with thoughtful engineering—from pay
 
 <div align="center">
 
-*Thanks for stopping by — take a look around.*
+*Thanks for stopping by - take a look around.*
 
 </div>
